@@ -1,4 +1,5 @@
 Welcome to the 422-proj2 wiki!
 
-Meeting Notes: blah blah
+Meeting Notes: 
+10/31 - decided algorithm
 
