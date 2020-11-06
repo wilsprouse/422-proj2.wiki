@@ -5,6 +5,6 @@ Tuesday 10/27th: Team established
 Wednesday 10/28th: Team committed to crossword puzzle idea
 Thursday 10/29th discuss algorithm, issues, assignment requirements as they pertain to crossword puzzle, try to find issues
 Saturday 10/31st-  review algorithm issues, look at other resources, consider instructor's responses
-Wednesday 11/4th- resolve confusion in algorithm, prepare for presentation
+Wednesday 11/4th- resolve confusion in algorithm, prepare for presentation. Validity will be determined by a word failing to contain a 2-letter combination that the word list fails to contain. Data structure will contain all non-valid two-letter combinations. When adding a word, program will determine the given attempted entry to be invalid if any intersecting word contains a 2-letter combination considered to be invalid.
 Thursday 11/5th- Presentation feedback (not team meeting) suggested constraint satisfaction
 
