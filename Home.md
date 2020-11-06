@@ -12,6 +12,7 @@ Thursday **11/5th-** Presentation feedback (not team meeting) suggested constrai
 
 
 **Developer Logs**:
+
 Week 1- establish grid, properties of a cell
 
 others?
