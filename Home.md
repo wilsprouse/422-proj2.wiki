@@ -11,12 +11,16 @@ Thursday **11/5th-** Presentation feedback (not team meeting) suggested constrai
 
 
 
-Developer Logs:
+**Developer Logs**:
 Week 1- establish grid, properties of a cell
+
 others?
 
 Week 2- modify grid, add variables to grid, 
+
 Graham: A-star
+
 Wil: row/column where-to-add-next-word chooser
-Shoshanah: python dictionary of all invalid two-letter combinations
+
+Shoshanah: python "dictionary" data structure of all invalid two-letter combinations
 
