@@ -8,3 +8,15 @@ Saturday 10/31st-  review algorithm issues, look at other resources, consider in
 Wednesday 11/4th- resolve confusion in algorithm, prepare for presentation. Validity will be determined by a word failing to contain a 2-letter combination that the word list fails to contain. Data structure will contain all non-valid two-letter combinations. When adding a word, program will determine the given attempted entry to be invalid if any intersecting word contains a 2-letter combination considered to be invalid.
 Thursday 11/5th- Presentation feedback (not team meeting) suggested constraint satisfaction
 
+
+
+
+Developer Logs:
+Week 1- establish grid, properties of a cell
+others?
+
+Week 2- modify grid, add variables to grid, 
+Graham: A-star
+Wil: row/column where-to-add-next-word chooser
+Shoshanah: python dictionary of all invalid two-letter combinations
+
