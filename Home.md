@@ -17,11 +17,11 @@ Week 1- establish grid, properties of a cell
 
 others?
 
-Week 2- modify grid, add variables to grid, 
+Week 2- modify grid, store each possible option of letter in a cell
 
-Graham: A-star
+Graham: word-finder
 
 Wil: row/column where-to-add-next-word chooser
 
-Shoshanah: python "dictionary" data structure of all invalid two-letter combinations
+Shoshanah: error-checker
 
