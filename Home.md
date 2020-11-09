@@ -1,6 +1,7 @@
 Welcome to the 422-proj2 wiki!
 
 **Meeting Notes:** 
+
 Tuesday **10/27th**: Team established
 
 Wednesday **10/28th**: Team thought of and committed to crossword puzzle topic
