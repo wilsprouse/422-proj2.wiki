@@ -29,13 +29,13 @@ others?
 
 Week 2- modify grid, store each possible option of letter in a cell
 
-Graham: word-finder
+Graham: word-finder.
 
 
-Wil: row/column chooser
+Wil: row/column chooser.
 
 
-Shoshanah: error-checker
+Shoshanah: error-checker.
 Established python "dictionary" to contain all pairs of invalid 2-letter combinations. 
 Wrote functions to loop through adjoining letters along one axis at beginning of word, then check for validity along whole row or column. Discarded.
 Wrote functions for checking validity of a combination consisting of a given letter plus every other single possible letter for given cell before or after given letter
