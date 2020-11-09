@@ -17,9 +17,9 @@ Wednesday **11/4th morning**: partial-team meeting: discuss objectives of error-
 Wednesday **11/4th evening**:
 3rd meeting: resolve confusion in algorithm for determining possible letters per cell, prepare for and rehearse presentation
 
-****Friday** 11/6th**: partial-team meeting: negotiate and modify cell and grid properties, why and how cell should store the possible letters it could hold
+Friday **11/6th**: partial-team meeting: negotiate and modify cell and grid properties, why and how cell should store the possible letters it could hold
 
-**Sunday 11/8th**: partial team meeting: review grid modifications, review potential uses for 2-letter combinations, point out potential upcoming issues
+Sunday **11/8th**: partial team meeting: review grid modifications, review potential uses for 2-letter combinations, point out potential upcoming issues
 
 **Developer Logs**:
 
