@@ -21,7 +21,8 @@ Friday **11/6th**: partial-team meeting: negotiate and modify cell and grid prop
 
 Sunday **11/8th**: partial team meeting: review grid modifications, review potential uses for 2-letter combinations, point out potential upcoming issues
 
-Thursday **11/12th**: review each member's part, what it's supposed to do, how far the part is in completion, discuss how to integrate parts
+Thursday **11/12th**: 
+4th meeting: review each member's part, what it's supposed to do, how far the part is in completion, discuss how to integrate parts
 
 **Developer Logs**:
 
