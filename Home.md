@@ -21,6 +21,8 @@ Friday **11/6th**: partial-team meeting: negotiate and modify cell and grid prop
 
 Sunday **11/8th**: partial team meeting: review grid modifications, review potential uses for 2-letter combinations, point out potential upcoming issues
 
+Thursday **11//12th**: review each member's part, what it's supposed to do, how far the part is in completion, discuss how to integrate parts
+
 **Developer Logs**:
 
 Week 1- establish grid, properties of a cell
@@ -29,7 +31,8 @@ others?
 
 Week 2- modify grid, store each possible option of letter in a cell
 
-Graham: word-finder.
+Graham: word-finder, grid.
+
 
 
 Wil: row/column chooser.
@@ -40,5 +43,7 @@ Established python "dictionary" to contain all pairs of invalid 2-letter combina
 Wrote functions to loop through adjoining letters along one axis at beginning of word, then check for validity along whole row or column. Discarded.
 Wrote functions for checking validity of a combination consisting of a given letter plus every other single possible letter for given cell before or after given letter
 
-Week 3
+Week 3- additional modifications and functions to Grid Class
+row/column chooser in progress, tested
+additional functions added to error-checker
 
