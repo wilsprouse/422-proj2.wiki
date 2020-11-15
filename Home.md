@@ -26,11 +26,11 @@ Thursday **11/12th**:
 
 **Developer Logs**:
 
-Week 1- establish grid, properties of a cell
+Week 1 (10/25th - 10/31st)- establish grid, properties of a cell
 
 others?
 
-Week 2- modify grid, store each possible option of letter in a cell
+Week 2 (11/1st - 11/7th)- modify grid, store each possible option of letter in a cell
 
 Graham: word-finder, grid.
 
@@ -44,7 +44,11 @@ Established python "dictionary" to contain all pairs of invalid 2-letter combina
 Wrote functions to loop through adjoining letters along one axis at beginning of word, then check for validity along whole row or column. Discarded.
 Wrote functions for checking validity of a combination consisting of a given letter plus every other single possible letter for given cell before or after given letter
 
-Week 3- additional modifications and functions to Grid Class, demonstrate
-row/column chooser progress, 
+Week 3 (11/8th - 11/14th)- additional modifications and functions to Grid Class, demonstrate row/column chooser progress, 
 additional functions added to error-checker
+
+Week 4 (11/15th - 11/21st)- integrate parts?, test performance & accuracy?
+
+Week 5 (11/22nd - 11/24th)
+Submission due Tuesday 11/24th end of day
 
