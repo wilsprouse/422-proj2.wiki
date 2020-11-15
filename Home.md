@@ -48,6 +48,7 @@ Week 3 (11/8th - 11/14th)- additional modifications and functions to Grid Class,
 additional functions added to error-checker
 
 Week 4 (11/15th - 11/21st)- integrate parts?, test performance & accuracy?
+**YOU ARE HERE**
 
 Week 5 (11/22nd - 11/24th)
 Submission due Tuesday 11/24th end of day
