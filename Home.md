@@ -36,7 +36,7 @@ Graham: word-finder, grid.
 
 
 
-Wil: row/column chooser.
+Wil: Worked on the Row/Column chooser so our algorithm would know where to look to put the next letter.
 
 
 Shoshanah: error-checker.
@@ -49,6 +49,7 @@ additional functions added to error-checker
 
 Week 4 (11/15th - 11/21st)- integrate parts?, test performance & accuracy?
 **YOU ARE HERE**
+Wil: Worked on code to identify possible positions left for words to go.
 
 Week 5 (11/22nd - 11/24th)
 Submission due Tuesday 11/24th end of day
