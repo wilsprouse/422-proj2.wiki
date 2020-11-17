@@ -52,7 +52,8 @@ additional functions added to error-checker
 
 Week 4 (11/15th - 11/21st)- integrate parts?, test performance & accuracy?
 Wil: Worked on code to identify possible positions left for words to go.
-Shoshanah: changed bit values to 0 for letters impossible at certain cells, based on 2-letter combination possibilities
+
+Shoshanah: changed bit values to 0 for letters impossible at certain cells, based on 2-letter combination im/possibilities
 
 Week 5 (11/22nd - 11/24th)
 Submission due Tuesday 11/24th end of day
