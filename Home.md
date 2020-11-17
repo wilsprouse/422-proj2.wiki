@@ -24,7 +24,7 @@ Sunday **11/8th**: partial team meeting: review grid modifications, review poten
 Thursday **11/12th**: 
 4th meeting: review each member's part, what it's supposed to do, how far the part is in completion, discuss how to integrate parts
 
-Monday 11/16th: Partial Team Meeting
+Monday **11/16th**: Partial Team Meeting:
 discussed problems with GitHub operations like commit, pull request; reviewed python dictionary data-structure built-in for-loop operation; briefly reviewed additional requirements for assignment beyond project construction
 
 **Developer Logs**:
