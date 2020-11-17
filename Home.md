@@ -24,6 +24,9 @@ Sunday **11/8th**: partial team meeting: review grid modifications, review poten
 Thursday **11/12th**: 
 4th meeting: review each member's part, what it's supposed to do, how far the part is in completion, discuss how to integrate parts
 
+Monday 11/16th: Partial Team Meeting
+discussed problems with GitHub operations like commit, pull request; reviewed python dictionary data-structure built-in for-loop operation; briefly reviewed additional requirements for assignment beyond project construction
+
 **Developer Logs**:
 
 Week 1 (10/25th - 10/31st)- establish grid, properties of a cell
@@ -41,15 +44,15 @@ Wil: Worked on the Row/Column chooser so our algorithm would know where to look 
 
 Shoshanah: error-checker.
 Established python "dictionary" to contain all pairs of invalid 2-letter combinations. 
-Wrote functions to loop through adjoining letters along one axis at beginning of word, then check for validity along whole row or column. Discarded.
-Wrote functions for checking validity of a combination consisting of a given letter plus every other single possible letter for given cell before or after given letter
+Wrote functions attempting to loop through adjoining letters along one axis at beginning of word, then check for validity along whole row or column. Discarded.
+Wrote functions for checking validity of a combination consisting of a given letter plus every other single possible letter for given cell 
 
 Week 3 (11/8th - 11/14th)- additional modifications and functions to Grid Class, demonstrate row/column chooser progress, 
 additional functions added to error-checker
 
 Week 4 (11/15th - 11/21st)- integrate parts?, test performance & accuracy?
-**YOU ARE HERE**
 Wil: Worked on code to identify possible positions left for words to go.
+Shoshanah: changed bit values to 0 for letters impossible at certain cells, based on 2-letter combination possibilities
 
 Week 5 (11/22nd - 11/24th)
 Submission due Tuesday 11/24th end of day
