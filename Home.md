@@ -30,7 +30,7 @@ discussed problems with GitHub operations like commit, pull request; reviewed py
 Tuesday **11/17th** 
 5th meeting: Check how far each part is, determine what is left to do on each part, discuss integrating each part. Plan is for part of team to meet next day at 4, work on integrating via Discord screen-share, and remaining part of team to join when available. Briefly discussed presentation on progress required for Thursday 11/19th, issues with GitHub pull requests, and reminders to do Group-Member Evaluations required by end of Wednesday 11/18th.
 
-Wednesday **11/18th**: FIRST SUCCESSFUL RUN proving that algorithm worked at least on a 2x2 and 3x3! 
+Wednesday **11/18th** Partial Meeting: FIRST SUCCESSFUL RUN proving that algorithm worked at least on a 2x2 and 3x3! 
 
 **Developer Logs**:
 
@@ -60,7 +60,7 @@ Wil: Worked on code to identify possible positions left for words to go.
 
 Shoshanah: wrote functions that will know which bit-values to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. Became confident and tested successfully Thursday 11/19th.
 
-Partial meeting Wednesday 11/18th that accomplished functioning crossword! Please fill in a few details, issues, solutions!?!
+Partial meeting Wednesday 11/18th that accomplished functioning crossword! Please replace this sentence with a few details, issues, solutions!?
 
 Week 5 (11/22nd - 11/24th)
 Submission due Tuesday 11/24th end of day
