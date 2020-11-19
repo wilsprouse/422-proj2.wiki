@@ -30,6 +30,8 @@ discussed problems with GitHub operations like commit, pull request; reviewed py
 Tuesday **11/17th** 
 5th meeting: Check how far each part is, determine what is left to do on each part, discuss integrating each part. Plan is for part of team to meet next day at 4, work on integrating via Zoom screen-share, and remaining part of team to join when available. Briefly discussed presentation on progress required for Thursday 11/19th, issues with GitHub pull requests, and reminders to do Group-Member Evaluations required by end of Wednesday 11/18th.
 
+Wednesday **11/18th**: FIRST SUCCESSFUL RUN proving that algorithm worked at least on a 2x2 and 3x3! 
+
 **Developer Logs**:
 
 Week 1 (10/25th - 10/31st)- establish grid, properties of a cell
