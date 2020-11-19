@@ -49,16 +49,18 @@ Wil: Worked on the Row/Column chooser so our algorithm would know where to look 
 
 Shoshanah: error-checker.
 Established python "dictionary" to contain all pairs of invalid 2-letter combinations. 
-Wrote functions attempting to loop through adjoining letters along one axis at beginning of word, then check for validity along whole row or column. Discarded.
+Wrote functions attempting to loop through adjoining letters along one axis at beginning of word, then check for validity 2 letters at a time along whole row or column. Discarded.
 Wrote functions for checking validity of a combination consisting of a given letter plus every other single possible letter for given cell 
 
 Week 3 (11/8th - 11/14th)- additional modifications and functions to Grid Class, demonstrate row/column chooser progress, 
 additional functions added to error-checker
 
-Week 4 (11/15th - 11/21st)- integrate parts?, test performance & accuracy?
+Week 4 (11/15th - 11/21st)- 
 Wil: Worked on code to identify possible positions left for words to go.
 
-Shoshanah: changed bit values to 0 for letters impossible at certain cells, based on 2-letter combination im/possibilities
+Shoshanah: wrote functions that will know which bit-values to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. Became confident and tested successfully Thursday 11/19th.
+
+Partial meeting Wednesday 11/18th that accomplished functioning crossword! Please fill in a few details, issues, solutions!?!
 
 Week 5 (11/22nd - 11/24th)
 Submission due Tuesday 11/24th end of day
