@@ -2,7 +2,7 @@ Welcome to the 422-proj2 wiki!
 
 **Team Roles**
 
-Graham: Build Master, Lead Architect Planner
+Graham: Build Master, Lead Architect Planner & Coder
 
 Wil: Repository Manager, Middleman on explanations of algorithms and parts' cooperation
 
