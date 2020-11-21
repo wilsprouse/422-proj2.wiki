@@ -12,9 +12,9 @@ Shoshanah: Documenter, Schedule Manager, Word Nerd
 
 Graham: Grid, Word Finder, Dictionary access, main data structure (non-binary tree)
 
-Wil: Row- and column-chooser
+Wil: Row- and Column-chooser
 
-Shoshanah: 2-letter validity checker
+Shoshanah: 2-letter-combination validity checker
 
 
 **Meeting Notes:** 
@@ -45,9 +45,9 @@ Monday **11/16th**: Partial Team Meeting:
 discussed problems with GitHub operations like commit, pull request; reviewed python dictionary data-structure built-in for-loop operation; briefly reviewed additional requirements for assignment beyond project construction
 
 Tuesday **11/17th** 
-5th meeting: Check how far each part is, determine what is left to do on each part, discuss integrating each part. Plan is for part of team to meet next day at 4, work on integrating via Discord screen-share, and remaining part of team to join when available. Briefly discussed presentation on progress required for Thursday 11/19th, issues with GitHub pull requests, and reminders to do Group-Member Evaluations required by end of Wednesday 11/18th.
+5th meeting: Check how far each part is, determine what is left to do on each part, discuss integrating each part. Wil and Graham decided to meet next day at 4:00, work on integrating via Discord screen-share, and Shoshanah will join when available ~8:00, as she cannot attend at 4:00. Briefly discussed presentation on progress required for Thursday 11/19th, issues with GitHub pull requests, and reminders to do Group-Member Evaluations required by end of Wednesday 11/18th.
 
-Wednesday **11/18th** Partial Meeting: FIRST SUCCESSFUL RUN proving that algorithm worked at least on a 2x2 and 3x3! 
+Wednesday **11/18th** Partial Meeting ~4:00: FIRST SUCCESSFUL RUN proving that algorithm worked at least on a 2x2 and 3x3! 
 
 Friday **11/20th** Partial Meeting: Discussed Github unintended or unwanted files, briefly discussed information to include in README, developed plan for heuristics, reviewed idea for twist
 
