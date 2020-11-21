@@ -1,5 +1,16 @@
 Welcome to the 422-proj2 wiki!
 
+**Team Roles**
+Graham: Build Master, Lead Architect Planner
+Wil: Repository Manager, middleman on explanations of algorithms and parts' cooperation
+Shoshanah: Documenter, Schedule Manager, Word Nerd, initially proposed crossword topic 
+
+**Coding Parts**
+Graham: Grid, Word Finder, Dictionary access, main data structure (non-binary tree)
+Wil: Row- and column-chooser
+Shoshanah: 2-letter validity checker
+
+
 **Meeting Notes:** 
 
 Tuesday **10/27th**: Team established
