@@ -6,7 +6,7 @@ Graham: Build Master, Lead Architect Planner
 
 Wil: Repository Manager, Middleman on explanations of algorithms and parts' cooperation
 
-Shoshanah: Documenter, Schedule Manager, Word Nerd, initially proposed crossword topic 
+Shoshanah: Documenter, Schedule Manager, Word Nerd
 
 **Coding Parts**
 
