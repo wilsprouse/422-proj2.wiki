@@ -32,6 +32,8 @@ Tuesday **11/17th**
 
 Wednesday **11/18th** Partial Meeting: FIRST SUCCESSFUL RUN proving that algorithm worked at least on a 2x2 and 3x3! 
 
+Friday **11/20th** Partial Meeting: Discussed Github unintended or unwanted files, briefly discussed information to include in README, developed plan for heuristics, reviewed idea for twist
+
 **Developer Logs**:
 
 Week 1 (10/25th - 10/31st)- establish grid, properties of a cell
@@ -58,7 +60,7 @@ additional functions added to error-checker
 Week 4 (11/15th - 11/21st)- 
 Wil: Worked on code to identify possible positions left for words to go.
 
-Shoshanah: wrote functions that will return which letters to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. Became confident and tested successfully Thursday 11/19th.
+Shoshanah: wrote functions that will return which letters to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. Became confident and tested successfully Thursday 11/19th early afternoon.
 
 Partial meeting Wednesday 11/18th that accomplished functioning crossword! Please replace this sentence with a few details, issues, solutions!?
 
