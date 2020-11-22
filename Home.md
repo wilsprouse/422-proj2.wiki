@@ -82,6 +82,7 @@ Wil: Worked on code to identify possible positions left for words to go.
 Shoshanah: wrote functions that will return which letters to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. Became confident and tested successfully Thursday 11/19th early afternoon.
 
 Partial meeting Wednesday 11/18th that accomplished functioning crossword! Please replace this sentence with a few details, issues, solutions!?
+PLEASE INSERT STATEMENT HERE THAT DESCRIBES THAT INTEGRATION WAS RELATIVELY SMOOTH, because we kept up with each other's logic throughout, communicated sufficiently, and created our parts accordingly.
 
 Week 5 (11/22nd - 11/24th)
 Submission due Tuesday 11/24th end of day
