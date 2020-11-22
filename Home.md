@@ -12,9 +12,9 @@ Shoshanah: Documenter, Schedule Manager, Word Nerd
 
 Graham: Grid, Word Finder, Dictionary access, main data structure (non-binary tree)
 
-Wil: Row- and Column-chooser
+Wil: Row- and Column-chooser, heuristic function
 
-Shoshanah: 2-letter-combination validity checker
+Shoshanah: 2-letter-combination validity checker, heuristic function
 
 
 **Meeting Notes:** 
