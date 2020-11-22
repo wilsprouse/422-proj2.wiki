@@ -51,6 +51,8 @@ Wednesday **11/18th** Partial Meeting ~4:00: FIRST SUCCESSFUL RUN proving that a
 
 Friday **11/20th** Partial Meeting: Discussed Github unintended or unwanted files, briefly discussed information to include in README, developed plan for heuristics, reviewed idea for twist
 
+Saturday **11/21st** Partial Meeting: Reviewed goals and elaborated on plan for heuristic function, reviewed run-time as-is, delegated heuristic function to Shoshanah and Wil, while Graham takes on other ways to optimize and test
+ 
 **Developer Logs**:
 
 Week 1 (10/25th - 10/31st)- establish grid, properties of a cell
