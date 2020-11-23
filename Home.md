@@ -6,7 +6,7 @@ Graham: Build Master, Lead Architect Planner & Coder
 
 Wil: Repository Manager, Middleman on explanations of algorithms and parts' cooperation
 
-Shoshanah: Documenter, Schedule Manager, Word Nerd
+Shoshanah: Process Documenter, Schedule Manager, Word Nerd
 
 **Coding Parts**
 
@@ -52,12 +52,12 @@ Wednesday **11/18th** Partial Meeting ~4:00: FIRST SUCCESSFUL RUN proving that a
 Friday **11/20th** Partial Meeting: Discussed Github unintended or unwanted files, briefly discussed information to include in README, developed plan for heuristics, reviewed idea for twist
 
 Saturday **11/21st** Partial Meeting: Reviewed goals of and elaborated on plan for heuristic function, reviewed run-time as-is, delegated heuristic function to Shoshanah and Wil, while Graham takes on other ways to optimize and test
+
+Sunday **11/22nd** Partial Meeting: Reviewed goals for heuristic function, began developing heuristics
  
 **Developer Logs**:
 
 Week 1 (10/25th - 10/31st)- establish grid, properties of a cell
-
-others?
 
 Week 2 (11/1st - 11/7th)- modify grid, store each possible option of letter in a cell
 
@@ -81,8 +81,12 @@ Wil: Finished the code to identify possible positions left for words to go.
 
 Shoshanah: wrote functions that will return which letters to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. Became confident and tested successfully Thursday 11/19th early afternoon.
 
-Partial meeting Wednesday 11/18th that resulted in a functioning crossword! Graham and Wil took their separate pieces of code and combined them to make this happen. The integration went very smoothly due to prior mutual agreement on how they would ultimately fit together when combining them. Shoshonnah joined the call at the end to see how we fit it together and watch the puzzle run correctly.
+Partial meeting Wednesday 11/18th that resulted in a functioning crossword! Graham and Wil took their separate pieces of code and combined them to make this happen. The integration went very smoothly due to prior mutual agreement on how they would ultimately fit together when combining them. Shoshanah joined the meeting when she was available and saw the result. 
 
 Week 5 (11/22nd - 11/24th)
-Submission due Tuesday 11/24th end of day
 
+Graham: optimizing A-Star, reducing run-time, reducing memory consumption
+
+Wil: developing heuristic functions and tests 
+
+Shoshanah: contributing to heuristics with letter-scoring function 
