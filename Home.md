@@ -49,7 +49,7 @@ Tuesday **11/17th**
 
 Wednesday **11/18th** Partial Meeting ~4:00: FIRST SUCCESSFUL RUN proving that algorithm worked at least on a 2x2 and 3x3! 
 
-Friday **11/20th** Partial Meeting: Discussed Github unintended or unwanted files, briefly discussed information to include in README, developed plan for heuristics, reviewed idea for twist
+Friday **11/20th** Partial Meeting: Discussed Github unintended or unwanted files, briefly discussed information to include in README, ideas for plan for heuristics, reviewed idea for twist
 
 Saturday **11/21st** Partial Meeting: Reviewed goals of and elaborated on plan for heuristic function, reviewed run-time as-is, delegated heuristic function to Shoshanah and Wil, while Graham takes on other ways to optimize and test
 
