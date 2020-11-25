@@ -57,7 +57,7 @@ Sunday **11/22nd** Partial Meeting: Reviewed goals for heuristic function, began
 
 Monday **11/23rd** Final official meeting: discussed issues with algorithm and Word Finder; tried to fix run-time issues 12+ hours straight beyond meeting, resulted in slight improvements in consistency and removing errors through 6X6 grid. 
 
-Tuesday **11/24th** Final tying up of loose ends, continue improving algorithm, update Readme file, finalize this wiki,  
+Tuesday **11/24th** Final tying up of loose ends, continue improving algorithm, update Readme file  
  
 **Developer Logs**:
 
