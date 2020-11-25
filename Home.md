@@ -54,6 +54,10 @@ Friday **11/20th** Partial Meeting: Discussed Github unintended or unwanted file
 Saturday **11/21st** Partial Meeting: Reviewed goals of and elaborated on plan for heuristic function, reviewed run-time as-is, delegated heuristic function to Shoshanah and Wil, while Graham takes on other ways to optimize and test
 
 Sunday **11/22nd** Partial Meeting: Reviewed goals for heuristic function, began developing heuristics
+
+Monday **11/23rd** Final official meeting: discussed issues with algorithm and Word Finder; tried to fix run-time issues 12+ hours straight beyond meeting, resulted in slight improvements in consistency and removing errors through 6X6 grid. 
+
+Tuesday **11/24th** Final tying up of loose ends, continue improving algorithm, update Readme file, finalize this wiki,  
  
 **Developer Logs**:
 
@@ -63,10 +67,7 @@ Week 2 (11/1st - 11/7th)- modify grid, store each possible option of letter in a
 
 Graham: Began work on WordFinder and expanded Grid file to use bitwise storing
 
-
-
 Wil: Worked on the Row/Column chooser so our algorithm would know where to look to put the next letter.
-
 
 Shoshanah: error-checker.
 Established python "dictionary" to contain all pairs of invalid 2-letter combinations. 
@@ -75,14 +76,20 @@ Wrote functions for checking validity of a combination consisting of a given let
 
 Week 3 (11/8th - 11/14th)- additional modifications and functions to Grid Class, demonstrate row/column chooser progress, 
 additional functions added to error-checker
+
 Graham: Finished initial WordFinder
 
-Week 4 (11/15th - 11/21st)- 
-Wil: Finished the code to identify possible positions left for words to go.
+Wil: 15x15 grid with same word repetitively
 
-Shoshanah: wrote functions that will return which letters to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. Became confident and tested successfully Thursday 11/19th early afternoon.
+Shoshanah: modified functions for checking validity of letter combinations, added the flexibility of letter combinations to check for validity given first letter of 2-letter combinations and second letter of 2-letter combinations in opposite direction. 
+
+Week 4 (11/15th - 11/21st)- 
 
 Graham: Collecting modules into AStar
+
+Wil: Finished the code to identify possible positions left for words to go.
+
+Shoshanah: wrote functions that will return which letters to change to 0's for letters impossible at certain cells, based on 2-letter combination im/possibilities. These go in both orientations- horizontal and vertical. Became confident and tested successfully Thursday 11/19th early afternoon.
 
 Partial meeting Wednesday 11/18th that resulted in a functioning crossword! Graham and Wil took their separate pieces of code and combined them to make this happen. The integration went very smoothly due to prior mutual agreement on how they would ultimately fit together when combining them. Shoshanah joined the meeting when she was available and saw the result. 
 
