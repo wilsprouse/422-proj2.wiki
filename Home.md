@@ -99,4 +99,4 @@ Graham: optimizing A-Star, reducing run-time, reducing memory consumption, fixin
 
 Wil: developing heuristic functions and tests 
 
-Shoshanah: contributing to heuristics with letter-scoring function 
+Shoshanah: contributing to heuristics with letter-scoring function, worked on HTML file-writer 
