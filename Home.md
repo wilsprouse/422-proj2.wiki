@@ -14,7 +14,7 @@ Graham: Grid, Word Finder, Dictionary access, main data structure (non-binary tr
 
 Wil: Row- and Column-chooser, heuristic function
 
-Shoshanah: 2-letter-combination validity checker, heuristic function
+Shoshanah: 2-letter-combination validity checker, HTML-writer
 
 
 **Meeting Notes:** 
